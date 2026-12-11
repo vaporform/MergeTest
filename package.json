@@ -1,0 +1,17 @@
+{
+  "name": "mergetest",
+  "version": "1.0.0",
+  "description": "Unit test suite for MergeTest",
+  "type": "module",
+  "scripts": {
+    "test": "vitest run",
+    "test:watch": "vitest"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "typescript": "^5.8.2",
+    "vitest": "^3.2.4"
+  }
+}
